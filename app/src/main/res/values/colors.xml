@@ -1,0 +1,6 @@
+<resources>
+    <color name="background">#1A1A2E</color>
+    <color name="text_primary">#FFFFFF</color>
+    <color name="button_primary">#7209B7</color>
+    <color name="button_secondary">#A100F2</color>
+</resources>
